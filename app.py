@@ -2,7 +2,7 @@ import streamlit as st
 
 # Page Configuration
 st.set_page_config(
-    page_title="My First Streamlit App",
+    page_title="My First Streamlit App titl change",
     page_icon="🚀",
     layout="wide"
 )
